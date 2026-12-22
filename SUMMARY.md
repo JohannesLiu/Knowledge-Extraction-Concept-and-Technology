@@ -16,7 +16,7 @@
 * [第三章：面向半结构化数据的知识抽取](Chapter3/3.0-Knowledge_Extraction_from_Semi_Structured_Data.md)
     * [3.1 面向 Web 页面的知识抽取](Chapter3/3.1-Knowledge_Extraction_from_Web_Page.md)
     * [3.2 面向百科数据的知识抽取](Chapter3/3.2-Knowledge_Extraction_from_Wiki.md)
-    * [3.3 实战：使用 Scrapy 抓取百度百科数据](Chapter3/3.3-Practice_Extraction_Baidu_Encyclopedia_Data.md)
+    * [3.3 实战：以百度百科页面为例编写 Scrapy 工程](Chapter3/3.3-Practice_Extraction_Baidu_Encyclopedia_Data.md)
     * [3.4 参考文献](Chapter3/3.4-Reference.md)
 * [第四章：面向非结构化数据的知识抽取](Chapter4/4.0-Knowledge_Extraction_from_Unstructured_Data.md)
     * [4.1 非结构化知识抽取概述](Chapter4/4.1-Introduction_to_Knowledge_Extraction_from_Unstructured_Data.md)
