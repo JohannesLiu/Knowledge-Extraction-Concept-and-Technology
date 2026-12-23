@@ -1,0 +1,11 @@
+# 书中代码的运行环境。升级版本后先运行 python scripts/check_book.py --update，
+# 再逐条核对输出的变化。
+rdflib==7.4.0
+beautifulsoup4==4.14.2
+lxml==6.0.2
+parsel==1.10.0
+jieba==0.42.1
+numpy==2.3.5
+scikit-learn==1.7.2
+matplotlib==3.10.6
+pytest==8.4.2

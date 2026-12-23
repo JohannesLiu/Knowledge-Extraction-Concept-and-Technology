@@ -1,16 +1,39 @@
-<!--
- * @Author: Johannes Liu
- * @LastEditors: Johannes Liu
- * @email: iexkliu@gmail.com
- * @github: https://github.com/johannesliu
- * @Date: 2023-07-15 23:14:21
- * @LastEditTime: 2023-07-19 00:47:59
- * @motto: Still water run deep
- * @Description: Modify here please
- * @FilePath: \Knowledge-Extraction-Concept-and-Technology\README.md
--->
-# Knowledge Extraction - Concept and Technology
+# 知识抽取：概念与技术
 
-**This book is being uploaded. Please wait.
-**
+作者：刘晓凯（Johannes Liu）
 
+## 前言
+
+知识图谱把世界上的事物和它们之间的关系组织成一张网，搜索引擎、智能问答和推荐系统都在使用它。图谱里的知识并不是现成的：它们散落在数据库、网页和大量文本之中，需要先识别出来，再整理成统一的形式。这个过程就是知识抽取。
+
+本书按照数据来源组织内容。数据的结构化程度越低，抽取就越困难，用到的方法也越不同：关系数据库可以靠映射规则转换，网页需要利用标签和版式，自然语言文本则要依靠自然语言处理技术。书中先讲清每类方法要解决的问题和基本原理，再用尽量短的代码演示它是怎样工作的。
+
+阅读本书需要会用 Python，并了解概率论的基本概念。
+
+## 版本说明
+
+| 版本 | 时间 | 说明 |
+|---|---|---|
+| 第一版 | 2021 年 8 月 8 日建立开源仓库，2023 年 7 月发布已完成的内容 | 作者拟定全书框架，写出前两章和第三、四章的一部分，在 GitHub 与 GitBook 发布 |
+| 第二版 | 2026 年 12 月 | 由作者与 AI 助手 Claude、Codex 协作完成 |
+
+第一版的日期取自本书 GitHub 仓库的提交记录。
+
+第二版在第一版的框架上补写了其余章节，重写了第四章的自然语言处理基础，修改了病句和错误，并为主要方法配上了可以运行的代码。书中印出的输出由代码实际运行得到，每次修改书稿都会自动重新运行并逐行核对。需要联网的代码不参与自动核对。
+
+## 本书结构
+
+* 第一章介绍知识抽取的定义与任务。
+* 第二章讲结构化数据：如何把关系数据库转换为 RDF。
+* 第三章讲半结构化数据：如何从网页和百科中抽取知识。
+* 第四章讲非结构化数据：命名实体识别、关系抽取与事件抽取。
+* 第五章讲知识挖掘，即在已有知识的基础上发现新的知识。
+* 第六章讨论跨语言的知识抽取。
+
+书中的代码按页组织：同一页的代码块从上到下依次运行。使用的软件版本见仓库中的 `requirements.txt`，安装方法如下：
+
+```bash
+git clone https://github.com/JohannesLiu/Knowledge-Extraction-Concept-and-Technology.git
+cd Knowledge-Extraction-Concept-and-Technology
+pip install -r requirements.txt
+```

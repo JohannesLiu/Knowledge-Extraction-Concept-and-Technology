@@ -1,0 +1,16 @@
+{
+  "summary": "SUMMARY.md",
+  "min_han": 120,
+  "min_han_index": 30,
+  "index_pages": [
+    "Chapter1/1.0-Introduction.md",
+    "Chapter2/2.0-Knowledge_Extraction_from_Structured_Data.md",
+    "Chapter3/3.0-Knowledge_Extraction_from_Semi_Structured_Data.md",
+    "Chapter4/4.0-Knowledge_Extraction_from_Unstructured_Data.md",
+    "Chapter5/5.0-Prelimary.md",
+    "Chapter6/6.0-Extended_Research.md"
+  ],
+  "not_in_summary": [
+    "CONTRIBUTING.md"
+  ]
+}
